@@ -1,0 +1,7 @@
+Data_Field,Collection_Purpose,Data_Category
+Customer_Name,Customer_Identification,Identity
+Mobile_Number,Order_Updates,Contact
+Email_Address,Account_Communication,Contact
+Delivery_Address,Product_Delivery,Location
+Order_History,Order_Management,Transaction
+Transaction_Reference,Payment_Reconciliation,Financial
